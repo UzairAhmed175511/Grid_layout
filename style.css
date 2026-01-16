@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  padding: 30px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.layout {
+  background: #1f2937;
+  overflow: hidden;
+}
+
+.header {
+  height: 22px;
+  background: #111827;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.red-dot {
+  background: #ff5f56;
+}
+.yellow-dot {
+  background: #ffbd2e;
+}
+.green-dot {
+  background: #27c93f;
+}
+
+.grid {
+  display: grid;
+  gap: 5px;
+  padding: 10px;
+  height: 190px;
+}
+.grid7 {
+  display: grid;
+  gap: 4px;
+  padding: 6px;
+  height: 120px;
+}
+
+.red {
+  background: #ff6b6b;
+}
+.orange {
+  background: #ffb26b;
+}
+.green {
+  background: #00a884;
+}
+.teal {
+  background: #2dd4bf;
+}
+.mint {
+  background: #3ddfb6;
+}
+
+.g1 {
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.g2 {
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+.big {
+  grid-row: span 2;
+}
+.col {
+  grid-column: span 2;
+}
+.col2 {
+  grid-column: span 3;
+}
+
+.g3 {
+  grid-template: repeat(3, 1fr) / 1fr 2fr;
+}
+.g3 .wide {
+  grid-column: span 2;
+}
+
+.g4 {
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.g5 {
+  grid-template: repeat(3, 1fr) / repeat(6, 1fr);
+}
+
+.g6 {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.g7 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 3fr;
+}
+.sub-g7 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.g8 {
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+.g8 .bottom {
+  grid-column: 1 / -1;
+}
+
+.g9 {
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1.5fr 1.5fr;
+}
+.header-bar {
+  flex: 1;
+  height: 6px;
+  background: #e5e7eb; /* light gray / white bar */
+  border-radius: 4px;
+  margin-left: 10px;
+}
